@@ -1,0 +1,167 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color:#fff8e1;
+
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+header{
+    background:#ff9800;
+    padding:15px 30px;
+    position:relative;
+}
+
+.titulo-nav{
+    text-align:center;
+}
+
+.titulo-nav img{
+    width:160px;
+    height:160px;
+    object-fit:contain;
+    position:absolute;
+    left:20px;
+    top:15px;
+}
+
+.titulo-nav h1{
+    margin:0;
+    color:white;
+    font-size:40px;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    padding:0;
+    margin-top:10px;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    font-size:16px;
+}
+
+.bienvenida{
+    text-align:center;
+    padding:30px;
+}
+
+.titulo{
+    text-align:center;
+    color:#e65100;
+}
+
+table{
+    width:90%;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+}
+
+table th{
+    background:#ffb300;
+    color:white;
+}
+
+table th, table td{
+    border:1px solid black;
+    padding:10px;
+    text-align:center;
+}
+
+.participantes{
+    text-align:center;
+    margin:40px 0;
+}
+
+.contenido-participantes{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.contenido-participantes img{
+    width:300px;
+    max-width:90%;
+    border-radius:15px;
+    
+}
+
+.nombres{
+    text-align:left;
+    font-size:18px;
+}
+
+/* Responsive */
+@media (max-width:600px){
+    .nombres{
+        text-align:center;
+    }
+}
+
+footer{
+    margin-top:auto;
+    background:#ffb74d;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.card{
+    
+    margin:20px;
+    padding:20px;
+    
+   
+}
+
+.producto{
+    width:250px;
+    margin:20px;
+    display:inline-block;
+    text-align:center;
+    animation: aparecer 1s;
+}
+
+.producto img{
+    width:200px;
+    border-radius:15px;
+}
+
+button{
+    display:block;
+    margin:auto;
+    padding:12px;
+    background:#ff9800;
+    color:white;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+}
+
+button:hover{
+    background:#e65100;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
